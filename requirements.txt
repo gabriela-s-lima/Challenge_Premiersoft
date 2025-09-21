@@ -1,0 +1,27 @@
+# Dependências do Sistema de Gestão de Saúde
+# Hackathon Premiersoft Challenge
+
+# Framework web
+streamlit==1.28.1
+
+# Banco de dados
+duckdb==0.9.1
+
+# Manipulação de dados
+pandas==2.1.3
+numpy==1.24.3
+
+# Visualizações
+plotly==5.17.0
+
+# IA e APIs
+google-generativeai==0.3.2
+
+# Utilitários
+python-dotenv==1.0.0
+pathlib2==2.3.7
+
+# Desenvolvimento (opcional)
+pytest==7.4.3
+black==23.11.0
+flake8==6.1.0
